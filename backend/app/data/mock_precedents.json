@@ -1,0 +1,52 @@
+[
+  {
+    "id": "tema_938_stj",
+    "tribunal": "STJ",
+    "type": "Recurso Repetitivo",
+    "tema": "Tema 938",
+    "tese": "1.1. Validade da cláusula contratual que transfere ao promitente-comprador a obrigação de pagar a comissão de corretagem nos contratos de promessa de compra e venda de unidade autônoma em regime de incorporação imobiliária, desde que previamente informado o preço total da aquisição da unidade autônoma, com o destaque do valor da comissão de corretagem; 1.2. Abusividade da cobrança pelo promitente-vendedor do serviço de assessoria técnico-imobiliária (SATI), ou atividade congênere, vinculado à celebração de promessa de compra e venda de imóvel.",
+    "summary": "Tese firmada pelo STJ no julgamento do REsp 1.599.511/SP, sob o rito dos recursos repetitivos. Trata da validade da transferência da comissão de corretagem ao consumidor em contratos de compra e venda de imóveis na planta, e da abusividade da taxa SATI.",
+    "status": "Vigente",
+    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2022/16082022-Tese-sobre-validade-da-taxa-de-corretagem-na-compra-de-imovel-na-planta-e-reafirmada.aspx"
+  },
+  {
+    "id": "tema_986_stj",
+    "tribunal": "STJ",
+    "type": "Recurso Repetitivo",
+    "tema": "Tema 986",
+    "tese": "A tarifa de inclusão de gravame eletrônico (TEIG/TIGE/TGR) é válida, desde que não configure onerosidade excessiva ao consumidor, devendo haver previsão expressa no contrato bancário.",
+    "summary": "Discussão sobre a legalidade da cobrança de tarifas administrativas em contratos bancários, especificamente a de inclusão de gravame.",
+    "status": "Vigente",
+    "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=986&cod_tema_final=986"
+  },
+  {
+    "id": "tema_405_stj",
+    "tribunal": "STJ",
+    "type": "Recurso Repetitivo",
+    "tema": "Tema 405",
+    "tese": "A ação de cobrança de diferenças de valores de complementação de ações por subscrição de ações decorrentes de contrato de participação financeira tem natureza pessoal e prescreve em vinte anos (Código Civil de 1916) ou dez anos (Código Civil de 2002).",
+    "summary": "Refere-se a contratos de telefonia (plano de expansão) e a prescrição para reclamar diferenças acionárias.",
+    "status": "Vigente",
+    "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=405&cod_tema_final=405"
+  },
+  {
+    "id": "tema_1015_stf",
+    "tribunal": "STF",
+    "type": "Repercussão Geral",
+    "tema": "Tema 1015",
+    "tese": "É constitucional a cobrança de contribuição assistencial aos empregados não sindicalizados, desde que assegurado o direito de oposição.",
+    "summary": "Julgamento do ARE 1018459, onde o STF mudou o entendimento anterior e passou a admitir a cobrança da contribuição assistencial de todos os trabalhadores, sindicalizados ou não, desde que haja acordo ou convenção coletiva e direito de oposição.",
+    "status": "Vigente",
+    "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=5129124&numeroProcesso=1018459&classeProcesso=ARE&numeroTema=1015"
+  },
+  {
+    "id": "sumula_385_stj",
+    "tribunal": "STJ",
+    "type": "Súmula",
+    "tema": "Súmula 385",
+    "tese": "Da anotação irregular em cadastro de proteção ao crédito, não cabe indenização por dano moral, quando preexistente legítima inscrição, ressalvado o direito ao cancelamento.",
+    "summary": "Caso de devedor contumaz. Se o consumidor já tem nome sujo legitimamente, uma nova negativação indevida não gera dano moral, apenas o direito de cancelar a anotação.",
+    "status": "Vigente",
+    "url": "https://www.stj.jus.br/docs_internet/revista/eletronica/stj-revista-sumulas-2010_13_capSumula385.pdf"
+  }
+]
